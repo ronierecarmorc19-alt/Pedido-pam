@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<title>Agora é oficial?</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #fff8f0;
+    color: #333;
+    text-align: center;
+}
+
+.container {
+    max-width: 700px;
+    margin: auto;
+    padding: 40px 20px;
+}
+
+h1 {
+    font-size: 40px;
+}
+
+.fade {
+    animation: fadeIn 2s ease;
+}
+
+@keyframes fadeIn {
+    from {opacity: 0;}
+    to {opacity: 1;}
+}
+
+.hidden {
+    display: none;
+}
+
+button {
+    padding: 15px 25px;
+    margin: 10px;
+    font-size: 18px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.sim {
+    background: #f4c542;
+}
+
+.nao {
+    background: #ddd;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container fade">
+
+<h1>Agora é oficial?</h1>
+<p>98%... carregando</p>
+
+<br><br>
+
+<p id="texto">
+Pam, as coisas aparentemente aconteceram muito rápido nos horários comuns da vida, mas a sensação é de conforto. Não tem peso, a consciência é leve e tenho paz no coração — isso só pode significar uma coisa: está sendo natural, e isso me alegra.
+
+<br><br>
+
+Você consegue extrair de mim a minha forma mais verdadeira. Isso é raro, é bom… e nos aproxima.
+
+<br><br>
+
+A gente fala de tudo, até o silêncio é bom kkkkk.
+
+<br><br>
+
+Eu gosto de você. Te admiro e quero te chamar oficialmente de minha namorada.
+
+<br><br>
+
+Eu tô dodói… com sintomas de paixão.
+E sim… eu te amo.
+
+<br><br>
+
+<b>Você me permite chegar aos 100%?</b>
+</p>
+
+<br><br>
+
+<div id="botoes">
+<button class="sim" onclick="aceitar()">SIM 💛</button>
+<button class="nao" onclick="negar()">NÃO 😅</button>
+</div>
+
+<h2 id="resposta" class="hidden"></h2>
+
+</div>
+
+<script>
+function aceitar() {
+    document.getElementById("resposta").innerHTML = "Agora estamos 100%! 💛";
+    document.getElementById("resposta").classList.remove("hidden");
+    document.getElementById("botoes").style.display = "none";
+}
+
+function negar() {
+    document.getElementById("resposta").innerHTML = "Resposta inválida 😂 tenta de novo!";
+    document.getElementById("resposta").classList.remove("hidden");
+}
+</script>
+
+</body>
+</html>
